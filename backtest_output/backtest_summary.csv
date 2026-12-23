@@ -1,0 +1,5 @@
+market,mode,start,end,bars,final_equity,net_return_pct,buy_hold_pct,cagr_pct,max_drawdown_pct,trades,win_rate_pct,profit_factor,avg_trade_pct
+BTCUSDT Binance 4h,long_only,2021-01-01,2026-05-21,11801,34162.8,241.63,168.61,25.64,-24.19,186,36.56,1.76,0.84
+BTCUSDT Binance 4h,long_short,2021-01-01,2026-05-21,11801,9146.54,-8.53,168.61,-1.64,-68.18,361,29.09,1.1,0.13
+GC=F Yahoo daily,long_only,2021-01-04,2026-05-21,1354,12989.2,29.89,137.53,4.99,-11.56,17,47.06,2.76,1.79
+GC=F Yahoo daily,long_short,2021-01-04,2026-05-21,1354,12854.57,28.55,137.53,4.79,-18.06,22,40.91,2.36,1.35

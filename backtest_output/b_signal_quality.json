@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-07-14T18:41:41+00:00",
+  "market": "BTCUSDT Binance 4h",
+  "start": "2021-01-01",
+  "end": "2026-07-14",
+  "bars": 12124,
+  "dot_confluence_used": 4,
+  "divergence_window_bars": 20,
+  "note": "Dots measured at confluence >= 4 of 5 (the strict 5/5 default is effectively unreachable at a deep-oversold cross because the RSI component conflicts with deep oversold). Dots-with-divergence require a same-direction confirmed pivot divergence within the trailing 20 bars. Per-signal forward-return quality of the B oscillator's core signals. Returns are direction-adjusted (green/bull-div long, red/bear-div short) so a positive mean means the signal moved the expected way. Random baseline uses uniformly sampled entries over the same period.",
+  "signals": {
+    "green_dot": {
+      "count": 32,
+      "h5": {
+        "n": 32,
+        "win_rate_pct": 68.75,
+        "mean_pct": 0.955,
+        "median_pct": 0.585
+      },
+      "h10": {
+        "n": 32,
+        "win_rate_pct": 59.38,
+        "mean_pct": 0.596,
+        "median_pct": 1.064
+      },
+      "h20": {
+        "n": 32,
+        "win_rate_pct": 65.62,
+        "mean_pct": 0.605,
+        "median_pct": 1.086
+      }
+    },
+    "red_dot": {
+      "count": 37,
+      "h5": {
+        "n": 37,
+        "win_rate_pct": 45.95,
+        "mean_pct": -0.679,
+        "median_pct": -0.208
+      },
+      "h10": {
+        "n": 37,
+        "win_rate_pct": 35.14,
+        "mean_pct": -1.331,
+        "median_pct": -0.999
+      },
+      "h20": {
+        "n": 37,
+        "win_rate_pct": 35.14,
+        "mean_pct": -2.229,
+        "median_pct": -0.78
+      }
+    },
+    "green_dot_with_bull_divergence": {
+      "count": 6,
+      "h5": {
+        "n": 6,
+        "win_rate_pct": 66.67,
+        "mean_pct": 0.982,
+        "median_pct": 1.666
+      },
+      "h10": {
+        "n": 6,
+        "win_rate_pct": 33.33,
+        "mean_pct": -2.695,
+        "median_pct": -1.531
+      },
+      "h20": {
+        "n": 6,
+        "win_rate_pct": 50.0,
+        "mean_pct": -3.744,
+        "median_pct": -3.539
+      }
+    },
+    "red_dot_with_bear_divergence": {
+      "count": 4,
+      "h5": {
+        "n": 4,
+        "win_rate_pct": 25.0,
+        "mean_pct": -1.063,
+        "median_pct": -1.1
+      },
+      "h10": {
+        "n": 4,
+        "win_rate_pct": 50.0,
+        "mean_pct": 0.002,
+        "median_pct": -0.417
+      },
+      "h20": {
+        "n": 4,
+        "win_rate_pct": 50.0,
+        "mean_pct": 0.238,
+        "median_pct": 0.199
+      }
+    },
+    "random_baseline_long": {
+      "count": 200,
+      "h5": {
+        "n": 200,
+        "win_rate_pct": 50.5,
+        "mean_pct": -0.162,
+        "median_pct": 0.014
+      },
+      "h10": {
+        "n": 200,
+        "win_rate_pct": 52.0,
+        "mean_pct": -0.17,
+        "median_pct": 0.14
+      },
+      "h20": {
+        "n": 200,
+        "win_rate_pct": 53.0,
+        "mean_pct": -0.167,
+        "median_pct": 0.133
+      }
+    },
+    "random_baseline_short": {
+      "count": 200,
+      "h5": {
+        "n": 200,
+        "win_rate_pct": 49.5,
+        "mean_pct": 0.162,
+        "median_pct": -0.014
+      },
+      "h10": {
+        "n": 200,
+        "win_rate_pct": 48.0,
+        "mean_pct": 0.17,
+        "median_pct": -0.14
+      },
+      "h20": {
+        "n": 200,
+        "win_rate_pct": 47.0,
+        "mean_pct": 0.167,
+        "median_pct": -0.133
+      }
+    }
+  }
+}

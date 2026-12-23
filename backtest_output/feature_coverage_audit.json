@@ -1,0 +1,921 @@
+{
+  "generated_at": "2026-07-14T18:49:33+00:00",
+  "passed": 57,
+  "total": 57,
+  "coverage_pct": 100.0,
+  "rows": [
+    {
+      "area": "A",
+      "requirement": "8-EMA ribbon overlay",
+      "file": "fusion_cipher_a_overlay.pine",
+      "markers": [
+        "Show 8-EMA ribbon",
+        "EMA 1",
+        "EMA 8",
+        "Ribbon cloud"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "A",
+      "requirement": "Heikin Ashi source workflow",
+      "file": "fusion_cipher_a_overlay.pine",
+      "markers": [
+        "Use Heikin Ashi source",
+        "haClose",
+        "effectiveUseHeikinAshi",
+        "srcClose == 0.0 ? 0.0"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "A",
+      "requirement": "Chart symbols for trend guidance",
+      "file": "fusion_cipher_a_overlay.pine",
+      "markers": [
+        "Blue triangle bull",
+        "Green dot",
+        "Long setup",
+        "Short setup",
+        "Yellow diamond",
+        "Bearish continuation diamond",
+        "Red X",
+        "barsSinceRedDiamond",
+        "Manipulation Yellow X"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "A",
+      "requirement": "Bullish and bearish continuation diamonds",
+      "file": "fusion_cipher_a_overlay.pine",
+      "markers": [
+        "yellowDiamond",
+        "bearishContinuationDiamond",
+        "Fusion A yellow diamond",
+        "Fusion A bearish continuation diamond"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "A",
+      "requirement": "Manipulation Yellow X warning",
+      "file": "fusion_cipher_a_overlay.pine",
+      "markers": [
+        "manipulationYellowX",
+        "Manipulation Yellow X volume spike",
+        "Fusion A manipulation yellow X"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "A",
+      "requirement": "Market workflow presets",
+      "file": "fusion_cipher_a_overlay.pine",
+      "markers": [
+        "Workflow preset",
+        "Crypto 4H",
+        "Gold Daily",
+        "Scalp 15M"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Six-oscillator style pane",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "White leading wave",
+        "Blue lagging wave",
+        "Yellow VWAP oscillator",
+        "Money flow",
+        "Purple RSI",
+        "Stoch RSI crossing regular RSI"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Heikin Ashi oscillator source workflow",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Use Heikin Ashi source",
+        "haClose",
+        "srcHlc3",
+        "srcClose"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "White/blue wave cross alerts",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "waveBullCross",
+        "waveBearCross",
+        "Fusion B white-blue wave bull cross",
+        "Fusion B white-blue wave bear cross"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Confluence dots and deep dots",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Green dot",
+        "Red dot",
+        "Deep green dot",
+        "Deep red dot",
+        "Minimum dot confluence",
+        "Require all B algorithms for dots",
+        "effectiveConfluence = requireAllDotAlgorithms ? 5"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Divergence with repaint-safe display modes",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Divergence display",
+        "Confirmed",
+        "Delayed Offset",
+        "Hidden",
+        "Bullish confirmed divergence"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Divergence connecting lines between oscillator pivots",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "max_lines_count = 500",
+        "drawDivLines",
+        "prevBullOscBar",
+        "prevBearOscBar",
+        "line.new(prevBull",
+        "line.new(prevBear"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Candle-body money-flow model default",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Candle Flow",
+        "candleFlow",
+        "input.string(\"Candle Flow\"",
+        "moneyFlowBase"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Optional non-repainting higher-timeframe wave confirmation",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Higher Timeframe",
+        "useMtfConfirmation",
+        "Higher timeframe",
+        "htfWaveUp",
+        "lookahead = barmerge.lookahead_off",
+        "\"HTF\""
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Purple RSI divergence labels and alerts",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Show RSI divergence labels",
+        "pivotRsiLow",
+        "pivotRsiHigh",
+        "rsiBullDiv",
+        "rsiBearDiv",
+        "Fusion B bullish RSI divergence",
+        "Fusion B bearish RSI divergence"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "RSI secondary trigger labels and alerts",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Show RSI secondary trigger labels",
+        "RSI secondary trigger level",
+        "rsiBullTrigger",
+        "rsiBearTrigger",
+        "RSI+",
+        "RSI-",
+        "Fusion B RSI secondary trigger up",
+        "Fusion B RSI secondary trigger down",
+        "RSI TRIG"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Money-flow and wave peak warnings",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Green money flow peak exit",
+        "Red money flow trough long",
+        "Blue wave top warning",
+        "Blue wave bottom warning"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Trigger-wave entry labels and alerts",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Show trigger wave labels",
+        "blueWaveBottomSignal",
+        "blueWaveTopSignal",
+        "bullTriggerWave",
+        "bearTriggerWave",
+        "TW+",
+        "Fusion B bullish trigger wave",
+        "Fusion B bearish trigger wave"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Anchor-qualified trigger-wave logic",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Show anchor wave labels",
+        "Require anchor wave for triggers",
+        "triggerAnchorWindow",
+        "triggerWaveDepthRatio",
+        "bullAnchorWave",
+        "bearAnchorWave",
+        "recentBullAnchor",
+        "bullTriggerAnchorOk",
+        "TRIGGER"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "MFI-style money-flow model",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Money flow model",
+        "MFI Blend",
+        "rawMoneyFlow",
+        "mfiPositiveFlow",
+        "mfiNegativeFlow",
+        "mfiCentered",
+        "moneyFlowBase"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Money-flow polarity bar and zero-cross alerts",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Show money flow polarity bar",
+        "Money flow polarity bar",
+        "Show money flow zero-cross labels",
+        "moneyFlowBullCross",
+        "moneyFlowBearCross",
+        "MF+",
+        "Fusion B money flow cross up",
+        "Fusion B money flow cross down",
+        "MF CROSS"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "VWAP/MFI/wave state dashboard",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "Show B state dashboard",
+        "VWAP LONG",
+        "FLOW IN",
+        "WAVE UP",
+        "STOCH/RSI"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "B",
+      "requirement": "Stoch RSI crosses regular RSI",
+      "file": "fusion_cipher_b_oscillator.pine",
+      "markers": [
+        "stochAboveRsi",
+        "stochRsiBullCross",
+        "Fusion B Stoch RSI crossed RSI up",
+        "Fusion B Stoch RSI crossed RSI down"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "SR",
+      "requirement": "Daily VWAP and daily high/low/mid",
+      "file": "fusion_cipher_sr_scalper.pine",
+      "markers": [
+        "Daily VWAP",
+        "Daily high",
+        "Daily low",
+        "Daily mid",
+        "Previous day high"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "SR",
+      "requirement": "Support/resistance dots and zones",
+      "file": "fusion_cipher_sr_scalper.pine",
+      "markers": [
+        "Cipher support",
+        "Cipher resistance",
+        "Support zone upper",
+        "Resistance zone lower"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "SR",
+      "requirement": "Intraday scalping context",
+      "file": "fusion_cipher_sr_scalper.pine",
+      "markers": [
+        "VWAP long retest",
+        "VWAP short retest",
+        "Long day",
+        "Short day",
+        "Support bounce"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "SR",
+      "requirement": "SR state dashboard for day bias and nearby levels",
+      "file": "fusion_cipher_sr_scalper.pine",
+      "markers": [
+        "Show SR state dashboard",
+        "SR DAY",
+        "VWAP ZONE",
+        "DAY RANGE",
+        "SUPPORT",
+        "RESIST",
+        "supportDistanceAtr",
+        "resistanceDistanceAtr"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "SR",
+      "requirement": "Safe pivot display modes",
+      "file": "fusion_cipher_sr_scalper.pine",
+      "markers": [
+        "Pivot dot display",
+        "Confirmed",
+        "Delayed Offset",
+        "Hidden"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "DBSI",
+      "requirement": "-5..28 score range",
+      "file": "fusion_cipher_dbsi.pine",
+      "markers": [
+        "DBSI score -5..28",
+        "math.max(-5, math.min(28",
+        "Bull trend threshold",
+        "Bear reversal threshold"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "DBSI",
+      "requirement": "36-check model",
+      "file": "fusion_cipher_dbsi.pine",
+      "markers": [
+        "positiveChecks",
+        "reversalRisk",
+        "score(cmf > 0)",
+        "score(mfiProxy < 45)"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "DBSI",
+      "requirement": "Heikin Ashi or standard source workflow",
+      "file": "fusion_cipher_dbsi.pine",
+      "markers": [
+        "Use Heikin Ashi source",
+        "haClose",
+        "srcHlc3",
+        "srcClose",
+        "math.max(math.abs(srcClose - srcOpen), syminfo.mintick)"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "DBSI",
+      "requirement": "Chart labels and alerts",
+      "file": "fusion_cipher_dbsi.pine",
+      "markers": [
+        "label.new",
+        "force_overlay = true",
+        "labelTopBearish",
+        "and not labelTopBearish",
+        "labelScoreTextColor",
+        "Fusion DBSI bull trend",
+        "Fusion DBSI bearish reversal"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "DBSI",
+      "requirement": "Top/bottom dual-band score behavior",
+      "file": "fusion_cipher_dbsi.pine",
+      "markers": [
+        "Top bearish strength score",
+        "showTopBearishScores",
+        "Fusion DBSI top bearish strength",
+        "labelTopBearish"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Risk",
+      "requirement": "Risk calculator trading tool",
+      "file": "fusion_cipher_risk_calculator.pine",
+      "markers": [
+        "Risk Calculator",
+        "Risk per trade %",
+        "Manual entry price",
+        "Manual stop price",
+        "SAFE",
+        "RISKY",
+        "DANGEROUS",
+        "KAMIKAZE",
+        "Margin Use",
+        "Total Cash Risk"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "All-in-one toolkit preserves major modules",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Workflow preset",
+        "Wave Lead",
+        "Ribbon EMA 1",
+        "Chart Long Setup",
+        "Chart Short Setup",
+        "Chart Red X",
+        "Chart Manipulation Yellow X",
+        "Chart VWAP",
+        "Dual-Band Score",
+        "Green Money Flow Peak Exit",
+        "Fusion B exit warning",
+        "Show state dashboard",
+        "STOCH/RSI",
+        "SR DAY",
+        "BULL SCORE",
+        "BEAR POWER"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined A ribbon color and Red X parity",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "ribbonFastColor",
+        "ribbonSlowColor",
+        "Chart Red X",
+        "chartRedX",
+        "barsSinceBearContinuation",
+        "alert(\"Fusion Cipher: chart Red X."
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined Heikin Ashi source workflow",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Use Heikin Ashi source",
+        "haClose",
+        "srcHlc3",
+        "srcClose",
+        "useHeikinAshiSource"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined white/blue wave cross visibility",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Show white/blue wave cross labels",
+        "bullCross",
+        "bearCross",
+        "W/B+",
+        "W/B-"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined Purple RSI divergence labels and alerts",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Show RSI divergence labels",
+        "pivotRsiLow",
+        "pivotRsiHigh",
+        "rsiBullDiv",
+        "rsiBearDiv",
+        "RSI DIV",
+        "bullish RSI divergence",
+        "bearish RSI divergence"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined RSI secondary trigger labels and dynamic alerts without plot-count increase",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Show RSI secondary trigger labels",
+        "RSI secondary trigger level",
+        "rsiBullTrigger",
+        "rsiBearTrigger",
+        "RSI+",
+        "RSI-",
+        "RSI TRIG",
+        "RSI secondary trigger up",
+        "RSI secondary trigger down"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined strict B-dot confluence",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Require all B algorithms for dots",
+        "effectiveDotConfluence = requireAllDotAlgorithms ? 5",
+        "bullDotConfluence",
+        "bearDotConfluence",
+        "stochRsiBullCross"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined MFI-style money-flow model",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Money flow model",
+        "MFI Blend",
+        "rawMoneyFlow",
+        "mfiPositiveFlow",
+        "mfiNegativeFlow",
+        "mfiCentered",
+        "mfBase"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined candle-body money-flow model default",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Candle Flow",
+        "candleFlow",
+        "input.string(\"Candle Flow\"",
+        "mfBase"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined divergence connecting lines between oscillator pivots",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "max_lines_count = 500",
+        "drawDivLines",
+        "prevBullOscBar",
+        "prevBearOscBar",
+        "line.new(prevBull",
+        "line.new(prevBear"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined money-flow zero-cross labels and dynamic alerts without plot-count increase",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Show money flow zero-cross labels",
+        "mfBullCross",
+        "mfBearCross",
+        "MF+",
+        "MF-",
+        "MF CROSS",
+        "money flow crossed above zero",
+        "money flow crossed below zero"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined dynamic B alerts without plot-count increase",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Enable dynamic alert() calls",
+        "alert(\"Fusion Cipher: white/blue wave bull cross.",
+        "yellow VWAP cross up",
+        "Stoch RSI crossed regular RSI up",
+        "bearish continuation diamond",
+        "alert.freq_once_per_bar_close"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined trigger-wave labels without plot-count increase",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Show trigger wave labels",
+        "blueWaveBottomSignal",
+        "blueWaveTopSignal",
+        "bullTriggerWave",
+        "bearTriggerWave",
+        "TW+",
+        "TW-",
+        "alert(\"Fusion Cipher: bullish trigger wave."
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined anchor-qualified trigger waves without plot-count increase",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Show anchor wave labels",
+        "Require anchor wave for triggers",
+        "triggerAnchorWindow",
+        "triggerWaveDepthRatio",
+        "bullAnchorWave",
+        "bearAnchorWave",
+        "recentBullAnchor",
+        "bullTriggerAnchorOk",
+        "TRIGGER"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined SR previous-day context",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Show previous day high/low reference lines",
+        "prevDayHigh",
+        "prevDayLow",
+        "line.new",
+        "force_overlay = true"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined SR dashboard range and nearest-level context",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "SR RANGE",
+        "SR LEVEL",
+        "srDailyPosition",
+        "srSupportDistanceAtr",
+        "srResistanceDistanceAtr",
+        "srSupportText",
+        "srResistanceText"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined DBSI 36-check parity",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "bullScore",
+        "bearPenalty",
+        "rawDbsiScore",
+        "dbsiBearStrengthScore",
+        "showTopBearishScores"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined DBSI hot/top-bearish dynamic alerts",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "showHotMomentumScores",
+        "HOT SCORE",
+        "DBSI top bearish strength",
+        "DBSI hot momentum",
+        "dbsiHotSignal",
+        "label.new(bar_index, srcLow",
+        "label.new(bar_index, srcHigh"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Combined",
+      "requirement": "Combined DBSI all-candle score label mode",
+      "file": "fusion_cipher_toolkit.pine",
+      "markers": [
+        "Show all DBSI candle scores",
+        "dbsiBullLabel",
+        "dbsiBearLabel",
+        "dbsiTopBearishLabel",
+        "and not dbsiTopBearishLabel",
+        "dbsiBullLabelColor"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Strategies",
+      "requirement": "Backtestable strategy artifacts",
+      "file": "fusion_cipher_strategy.pine",
+      "markers": [
+        "strategy(",
+        "strategy.entry",
+        "strategy.exit",
+        "Long only"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Strategies",
+      "requirement": "Clean VWAP momentum alternative",
+      "file": "vwap_momentum_strategy.pine",
+      "markers": [
+        "VWAP Momentum",
+        "Entry mode",
+        "Pullback",
+        "Use backtest window",
+        "Long momentum score",
+        "Minimum VWAP slope ATR",
+        "Avoid wide signal bars"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Evidence",
+      "requirement": "Static vulnerability audit",
+      "file": "tool_vulnerability_audit.py",
+      "markers": [
+        "future-leak",
+        "repaint-appearance",
+        "execution-model",
+        "position-sizing"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    },
+    {
+      "area": "Evidence",
+      "requirement": "Local QA and TradingView validation plan",
+      "file": "TRADINGVIEW_VALIDATION_CHECKLIST.md",
+      "markers": [
+        "Compile Checks",
+        "Visual Checks",
+        "Non-Repainting Divergence Check",
+        "Pass Criteria"
+      ],
+      "exists": true,
+      "passed": true,
+      "missing": []
+    }
+  ]
+}

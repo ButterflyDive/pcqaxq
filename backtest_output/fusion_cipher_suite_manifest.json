@@ -1,0 +1,181 @@
+{
+  "generated_at": "2026-05-31T19:19:47+00:00",
+  "suite": "Fusion Cipher TradingView Suite [Original]",
+  "affiliation": "Not affiliated with Market Cipher; no proprietary source code included.",
+  "qa_summary": {
+    "passed": true,
+    "failures": []
+  },
+  "artifacts": [
+    {
+      "file": "fusion_cipher_a_overlay.pine",
+      "role": "A-style EMA ribbon and chart-symbol overlay",
+      "exists": true,
+      "bytes": 12813,
+      "sha256": "d3385dbc0722fe35610e6c1a87e8cdc92b8dfbbce0d8ef0588273225886fcc0f",
+      "line_count": 158,
+      "pine_v6": true,
+      "plot_count": 30
+    },
+    {
+      "file": "fusion_cipher_b_oscillator.pine",
+      "role": "B-style oscillator pane",
+      "exists": true,
+      "bytes": 28201,
+      "sha256": "ea694a8d4e19e9159e097e5e4ad5b3b542da8d68d2b1de3e01321a6aec543994",
+      "line_count": 355,
+      "pine_v6": true,
+      "plot_count": 56
+    },
+    {
+      "file": "fusion_cipher_sr_scalper.pine",
+      "role": "SR-style intraday support/resistance and VWAP overlay",
+      "exists": true,
+      "bytes": 11822,
+      "sha256": "6af1d0d44846f12156f159171b758a08bbdf5052233e4856be4152f2f037ff64",
+      "line_count": 149,
+      "pine_v6": true,
+      "plot_count": 30
+    },
+    {
+      "file": "fusion_cipher_dbsi.pine",
+      "role": "DBSI-style -5..28 candle score",
+      "exists": true,
+      "bytes": 9240,
+      "sha256": "f2a7f0ff3b68fdf30252e1bf80c89c2e38df55ddab1980c47193471b7d65fa92",
+      "line_count": 170,
+      "pine_v6": true,
+      "plot_count": 9
+    },
+    {
+      "file": "fusion_cipher_risk_calculator.pine",
+      "role": "Risk calculator companion",
+      "exists": true,
+      "bytes": 8208,
+      "sha256": "f2e08114145c528496b252bacb44e93f87a080f31544c0335bbc062b868ad66b",
+      "line_count": 119,
+      "pine_v6": true,
+      "plot_count": 2
+    },
+    {
+      "file": "fusion_cipher_toolkit.pine",
+      "role": "Combined multi-module toolkit",
+      "exists": true,
+      "bytes": 51374,
+      "sha256": "cd65583deb5ee59a111089af3b409afa599ab7e29528714dd8c07e4265e7c023",
+      "line_count": 694,
+      "pine_v6": true,
+      "plot_count": 63
+    },
+    {
+      "file": "fusion_cipher_strategy.pine",
+      "role": "Backtestable confluence strategy",
+      "exists": true,
+      "bytes": 11946,
+      "sha256": "0fafb1ccc799b094f7ba8286c62de403f471801df3f7a0ab7c74f55045f2fad7",
+      "line_count": 223,
+      "pine_v6": true,
+      "plot_count": 12
+    },
+    {
+      "file": "vwap_momentum_strategy.pine",
+      "role": "Simpler VWAP momentum strategy",
+      "exists": true,
+      "bytes": 10481,
+      "sha256": "d6cecbe689c3dc9d0d8939e090615fe5bdd3570830b09cb2a5a33859dd2286ab",
+      "line_count": 173,
+      "pine_v6": true,
+      "plot_count": 14
+    },
+    {
+      "file": "backtest_fusion_cipher.py",
+      "role": "Local sanity backtester for confluence strategy",
+      "exists": true,
+      "bytes": 30866,
+      "sha256": "0244f931b3d63deb217c3314867ed5bed0aceb820502c983cafc42b21daee151",
+      "line_count": 820,
+      "pine_v6": null,
+      "plot_count": null
+    },
+    {
+      "file": "backtest_vwap_momentum.py",
+      "role": "Local sanity backtester for VWAP momentum strategy",
+      "exists": true,
+      "bytes": 15957,
+      "sha256": "4e1a4b0ba90c13a6f0ce9bd9071eac241e0a75dfcba31b2fee36de0ba90f40c8",
+      "line_count": 367,
+      "pine_v6": null,
+      "plot_count": null
+    },
+    {
+      "file": "pine_suite_qa.py",
+      "role": "Static QA scanner for suite feature evidence",
+      "exists": true,
+      "bytes": 13113,
+      "sha256": "485fd83262a2e3496ff9bc3414065c85fce2ca062e2beec130acabc569561987",
+      "line_count": 392,
+      "pine_v6": null,
+      "plot_count": null
+    },
+    {
+      "file": "tool_vulnerability_audit.py",
+      "role": "Static risk audit for repaint, execution, and TradingView-limit vulnerabilities",
+      "exists": true,
+      "bytes": 12059,
+      "sha256": "3eec25d1e20065cde093caa60807f037843e59785fe3e598d0f917b3b8dd7872",
+      "line_count": 342,
+      "pine_v6": null,
+      "plot_count": null
+    },
+    {
+      "file": "feature_coverage_audit.py",
+      "role": "Requirement-by-requirement feature coverage audit",
+      "exists": true,
+      "bytes": 17651,
+      "sha256": "05b1a12d2e02045b8f04eeebb80a0d3548b1e4251b2b82e3c4c905d6cf58ba77",
+      "line_count": 380,
+      "pine_v6": null,
+      "plot_count": null
+    },
+    {
+      "file": "TRADINGVIEW_VALIDATION_CHECKLIST.md",
+      "role": "Manual Pine Editor validation checklist",
+      "exists": true,
+      "bytes": 7876,
+      "sha256": "829c60385d1aaf800ab74b03f376564e44b9ad97c9d8bf69ad4c92d064112ba9",
+      "line_count": 95,
+      "pine_v6": null,
+      "plot_count": null
+    },
+    {
+      "file": "FUSION_CIPHER_FIDELITY_AUDIT.md",
+      "role": "Current fidelity and gap audit",
+      "exists": true,
+      "bytes": 7175,
+      "sha256": "1b586c5e013884165b90a52aaa6737b268825c1a5df6af9a8a347a8470394558",
+      "line_count": 68,
+      "pine_v6": null,
+      "plot_count": null
+    },
+    {
+      "file": "TOOL_VULNERABILITIES.md",
+      "role": "Trading-system vulnerability notes",
+      "exists": true,
+      "bytes": 8070,
+      "sha256": "2c87ee3749e95125e1512346072001115b0674e01cb645198c86bdb2b36b1099",
+      "line_count": 76,
+      "pine_v6": null,
+      "plot_count": null
+    },
+    {
+      "file": "README.md",
+      "role": "User-facing overview and install notes",
+      "exists": true,
+      "bytes": 14420,
+      "sha256": "3c9994fdd7dda5e1374672b668638d4b8bf8cf17abb35d2c6d561b6aeab8e807",
+      "line_count": 223,
+      "pine_v6": null,
+      "plot_count": null
+    }
+  ]
+}

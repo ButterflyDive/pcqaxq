@@ -1,0 +1,121 @@
+{
+  "generated_at": "2026-07-14T18:49:33+00:00",
+  "files": {
+    "fusion_cipher_a_overlay.pine": {
+      "exists": true,
+      "pine_v6": true,
+      "declaration": true,
+      "plot_count": 30,
+      "under_plot_limit": true,
+      "missing_markers": [],
+      "forbidden_hits": [],
+      "safe_negative_offsets": true,
+      "dbsi_positive_checks": null,
+      "dbsi_reversal_risk_checks": null,
+      "dbsi_36_check_model": true,
+      "passed": true
+    },
+    "fusion_cipher_b_oscillator.pine": {
+      "exists": true,
+      "pine_v6": true,
+      "declaration": true,
+      "plot_count": 56,
+      "under_plot_limit": true,
+      "missing_markers": [],
+      "forbidden_hits": [],
+      "safe_negative_offsets": true,
+      "dbsi_positive_checks": null,
+      "dbsi_reversal_risk_checks": null,
+      "dbsi_36_check_model": true,
+      "passed": true
+    },
+    "fusion_cipher_sr_scalper.pine": {
+      "exists": true,
+      "pine_v6": true,
+      "declaration": true,
+      "plot_count": 30,
+      "under_plot_limit": true,
+      "missing_markers": [],
+      "forbidden_hits": [],
+      "safe_negative_offsets": true,
+      "dbsi_positive_checks": null,
+      "dbsi_reversal_risk_checks": null,
+      "dbsi_36_check_model": true,
+      "passed": true
+    },
+    "fusion_cipher_dbsi.pine": {
+      "exists": true,
+      "pine_v6": true,
+      "declaration": true,
+      "plot_count": 9,
+      "under_plot_limit": true,
+      "missing_markers": [],
+      "forbidden_hits": [],
+      "safe_negative_offsets": true,
+      "dbsi_positive_checks": 28,
+      "dbsi_reversal_risk_checks": 8,
+      "dbsi_36_check_model": true,
+      "passed": true
+    },
+    "fusion_cipher_risk_calculator.pine": {
+      "exists": true,
+      "pine_v6": true,
+      "declaration": true,
+      "plot_count": 2,
+      "under_plot_limit": true,
+      "missing_markers": [],
+      "forbidden_hits": [],
+      "safe_negative_offsets": true,
+      "dbsi_positive_checks": null,
+      "dbsi_reversal_risk_checks": null,
+      "dbsi_36_check_model": true,
+      "passed": true
+    },
+    "fusion_cipher_toolkit.pine": {
+      "exists": true,
+      "pine_v6": true,
+      "declaration": true,
+      "plot_count": 59,
+      "under_plot_limit": true,
+      "missing_markers": [],
+      "forbidden_hits": [],
+      "safe_negative_offsets": true,
+      "dbsi_positive_checks": 28,
+      "dbsi_reversal_risk_checks": 8,
+      "dbsi_36_check_model": true,
+      "passed": true
+    },
+    "fusion_cipher_strategy.pine": {
+      "exists": true,
+      "pine_v6": true,
+      "declaration": true,
+      "plot_count": 12,
+      "under_plot_limit": true,
+      "missing_markers": [],
+      "forbidden_hits": [],
+      "safe_negative_offsets": true,
+      "dbsi_positive_checks": null,
+      "dbsi_reversal_risk_checks": null,
+      "dbsi_36_check_model": true,
+      "passed": true
+    },
+    "vwap_momentum_strategy.pine": {
+      "exists": true,
+      "pine_v6": true,
+      "declaration": true,
+      "plot_count": 14,
+      "under_plot_limit": true,
+      "missing_markers": [],
+      "forbidden_hits": [],
+      "safe_negative_offsets": true,
+      "dbsi_positive_checks": null,
+      "dbsi_reversal_risk_checks": null,
+      "dbsi_36_check_model": true,
+      "passed": true
+    }
+  },
+  "summary": {
+    "passed": true,
+    "failures": []
+  }
+}
